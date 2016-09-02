@@ -2,7 +2,9 @@
 
 ##Install
 - clone this repository to your device (Raspberry Pi)
- - git clone 
+
+
+ `git clone https://github.com/DragonDope/temperature_pi.git`
 
 ###Necessary tools
 the following tools are necessary that the temperature_pi can be run:
@@ -12,5 +14,5 @@ the following tools are necessary that the temperature_pi can be run:
 - python-rrdtool
 - python-dev
 
-They can be install by the "apt-get install ".
+They can be install by the `apt-get install <tool>`.
 
